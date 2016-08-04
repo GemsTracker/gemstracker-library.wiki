@@ -1,1 +1,1 @@
-[API](../wiki/api/ApiIndex)
+[API](ApiIndex)
