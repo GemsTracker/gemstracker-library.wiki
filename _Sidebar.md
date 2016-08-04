@@ -1,1 +1,1 @@
-[API](api/ApiIndex.md)
+[API](../api/ApiIndex)
