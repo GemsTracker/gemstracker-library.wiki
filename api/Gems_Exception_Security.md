@@ -1,0 +1,85 @@
+Gems_Exception_Security
+===============
+
+Marker class for exception type
+
+
+
+
+* Class name: Gems_Exception_Security
+* Namespace: 
+* Parent class: [Gems_Exception](Gems_Exception.md)
+
+
+
+
+
+Properties
+----------
+
+
+### $info
+
+    private string $info
+
+Optional extra information on the exception
+
+
+
+* Visibility: **private**
+
+
+Methods
+-------
+
+
+### __construct
+
+    mixed Gems_Exception::__construct(String $msg, integer $code, \Exception $previous, string $info)
+
+
+
+
+
+* Visibility: **public**
+* This method is defined by [Gems_Exception](Gems_Exception.md)
+
+
+#### Arguments
+* $msg **String** - &lt;p&gt;The message&lt;/p&gt;
+* $code **integer** - &lt;p&gt;the HttpResponseCode for this exception&lt;/p&gt;
+* $previous **Exception**
+* $info **string** - &lt;p&gt;Optional extra information on the exception&lt;/p&gt;
+
+
+
+### getInfo
+
+    String Gems_Exception::getInfo()
+
+Returns optional extra information in the exception
+
+
+
+* Visibility: **public**
+* This method is defined by [Gems_Exception](Gems_Exception.md)
+
+
+
+
+### setInfo
+
+    mixed Gems_Exception::setInfo(string $info)
+
+Optional extra information on the exception
+
+
+
+* Visibility: **public**
+* This method is defined by [Gems_Exception](Gems_Exception.md)
+
+
+#### Arguments
+* $info **string**
+
+

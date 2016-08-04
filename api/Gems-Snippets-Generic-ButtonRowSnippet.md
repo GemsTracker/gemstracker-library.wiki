@@ -1,0 +1,122 @@
+Gems\Snippets\Generic\ButtonRowSnippet
+===============
+
+Displays the parent menu item (if existing) plus any current
+level buttons that are visible
+
+
+
+
+* Class name: ButtonRowSnippet
+* Namespace: Gems\Snippets\Generic
+* Parent class: MUtil_Snippets_SnippetAbstract
+
+
+
+
+
+Properties
+----------
+
+
+### $addCurrentChildren
+
+    protected boolean $addCurrentChildren = false
+
+Add the children of the current menu item
+
+
+
+* Visibility: **protected**
+
+
+### $addCurrentParent
+
+    protected boolean $addCurrentParent = false
+
+Add the parent of the current menu item
+
+
+
+* Visibility: **protected**
+
+
+### $addCurrentSiblings
+
+    protected boolean $addCurrentSiblings = false
+
+Add the siblings of the current menu item
+
+
+
+* Visibility: **protected**
+
+
+### $anyParameterSiblings
+
+    protected boolean $anyParameterSiblings = false
+
+Add siblings of the current menu item with any paramters.
+
+Add only those with the same when false.
+
+* Visibility: **protected**
+
+
+### $menu
+
+    protected \Gems_Menu $menu
+
+Required
+
+
+
+* Visibility: **protected**
+
+
+### $request
+
+    protected \Zend_Controller_Request_Abstract $request
+
+Required
+
+
+
+* Visibility: **protected**
+
+
+Methods
+-------
+
+
+### addButtons
+
+    mixed Gems\Snippets\Generic\ButtonRowSnippet::addButtons(\Gems_Menu_MenuList $menuList)
+
+Set the menu items (allows for overruling in subclasses)
+
+
+
+* Visibility: **protected**
+
+
+#### Arguments
+* $menuList **[Gems_Menu_MenuList](Gems_Menu_MenuList.md)**
+
+
+
+### getHtmlOutput
+
+    \MUtil_Html_HtmlInterface Gems\Snippets\Generic\ButtonRowSnippet::getHtmlOutput(\Zend_View_Abstract $view)
+
+Create the snippets content
+
+This is a stub function either override getHtmlOutput() or override render()
+
+* Visibility: **public**
+
+
+#### Arguments
+* $view **Zend_View_Abstract** - &lt;p&gt;Just in case it is needed here&lt;/p&gt;
+
+
